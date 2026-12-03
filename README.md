@@ -21,7 +21,7 @@ The main goal is to understand the factors associated with loan default and comp
 - Identify a suitable model based on the evaluation results.
 
 3. Dataset
-
+ 
 - Dataset: Small Business Creditworthiness Dataset
 - File used: "creditworthiness_raw_sample.csv"
 
