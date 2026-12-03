@@ -59,37 +59,37 @@ Target Variable: "default_within_12m"
 
 5. Project Workflow
 
-1. Load the business creditworthiness dataset.
-2. Inspect the dataset and understand its structure.
-3. Identify missing values.
-4. Perform data cleaning and preprocessing.
-5. Handle missing numerical and categorical values.
-6. Apply feature encoding and scaling.
-7. Perform Exploratory Data Analysis (EDA).
-8. Analyze correlations between features and loan defaults.
-9. Separate input features and target variables.
-10. Split the dataset into training and testing sets.
-11. Train different Machine Learning classification models.
-12. Evaluate and compare model performance.
-13. Visualize the model comparison results.
+    1. Load the business creditworthiness dataset.
+    2. Inspect the dataset and understand its structure.
+    3. Identify missing values.
+    4. Perform data cleaning and preprocessing.
+    5. Handle missing numerical and categorical values.
+    6. Apply feature encoding and scaling.
+    7. Perform Exploratory Data Analysis (EDA).
+    8. Analyze correlations between features and loan defaults.
+    9. Separate input features and target variables.
+   10. Split the dataset into training and testing sets.
+   11. Train different Machine Learning classification models.
+   12. Evaluate and compare model performance.
+   13. Visualize the model comparison results.
 
 6. Machine Learning Algorithms
 
 The project implements four Machine Learning classification algorithms.
 
-1. Logistic Regression
+   1. Logistic Regression
 
 Logistic Regression is used to predict the probability of a business defaulting on its loan. It is a classification algorithm suitable for binary prediction problems.
 
-2. Decision Tree Classifier
+   2. Decision Tree Classifier
 
 Decision Tree uses a tree-like structure to make predictions based on business financial features and decision rules.
 
-3. Random Forest Classifier
+   3. Random Forest Classifier
 
 Random Forest combines multiple decision trees to improve prediction performance and reduce overfitting.
 
-4. Support Vector Machine (SVM)
+   4. Support Vector Machine (SVM)
 
 SVM identifies an optimal decision boundary to classify businesses into default and non-default categories. The project uses an RBF kernel.
 
