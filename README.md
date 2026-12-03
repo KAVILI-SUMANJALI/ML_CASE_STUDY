@@ -178,12 +178,4 @@ Logistic Regression achieved the highest test accuracy in the recorded experimen
 
 The project provides a foundation for understanding financial data analysis and developing predictive models for business credit risk assessment.
 
----
 
-Author
-
-Kavili Sumanjali
-
-B.Tech – Computer Science and Engineering (Data Science)
-
-GitHub: https://github.com/KAVILI-SUMANJALI
